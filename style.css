@@ -1,0 +1,77 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #03a7cb;
+      color: #fff;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.245);
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.179);
+      width: 380px;
+    }
+
+    .container h2 {
+      margin-bottom: 15px;
+      letter-spacing: 1px;
+    }
+
+    .password {
+      background: #fff;
+      color: #222;
+      padding: 10px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .password p {
+      margin: 0;
+      font-weight: bold;
+      word-break: break-all;
+    }
+
+    .password_copyBtn {
+      background: #4b6cb7;
+      color: #fff;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .password_copyBtn:hover {
+      background: #3b5998;
+    }
+
+    #randomPasswordBtton {
+      background: #00b09b;
+      background: linear-gradient(to right, #f93ca1, #a8f81f);
+      border: none;
+      padding: 10px 20px;
+      color: white;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #randomPasswordBtton:hover {
+      transform: scale(1.05);
+      opacity: 0.9;
+    }
